@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-09 22:06:00",
+  "last_updated": "2026-12-11 01:05:51",
   "rates": [
     {
       "bank": "Banco BHD",
-      "buy": 58.9,
-      "sell": 62.25
+      "buy": 59.1,
+      "sell": 62.35
     },
     {
       "bank": "Banco Lafise",
-      "buy": 59.05,
-      "sell": 62.25
+      "buy": 59.15,
+      "sell": 62.35
     }
   ]
 }
