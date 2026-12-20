@@ -1,4 +1,10 @@
 {
-  "last_updated": "2026-12-19 12:23:29",
-  "rates": []
+  "last_updated": "2026-12-20 12:38:32",
+  "rates": [
+    {
+      "bank": "Banco Lafise",
+      "buy": 59.15,
+      "sell": 62.35
+    }
+  ]
 }
